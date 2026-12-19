@@ -59,8 +59,13 @@ body {
     color: #fff !important;
 }
 
-.navbar-start .is-active:hover {
-    color: #000 !important;
+.navbar-start > a.navbar-item:hover,
+.navbar-start > a.navbar-item:focus,
+.navbar-start > a.navbar-item.is-active:hover,
+.navbar-start > a.navbar-item.is-active:focus {
+    background-color: #32006e;
+    color: #fff !important;
+    text-decoration: underline;
 }
 
 .footer a {
@@ -82,4 +87,23 @@ body {
 }
 
 .speaker-card {
+}
+
+/* Accessibility: skip link and visible keyboard focus */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  z-index: 1000;
+  padding: 0.5rem 1rem;
+  background: #fff;
+  color: #000;
+}
+.skip-link:focus {
+  left: 0;
+}
+a:focus-visible,
+.navbar-burger:focus-visible {
+  outline: 3px solid #ffbf47;
+  outline-offset: 2px;
 }

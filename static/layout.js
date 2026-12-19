@@ -8,17 +8,24 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Add a click event on each of them
     $navbarBurgers.forEach(function ($el) {
-      $el.addEventListener('click', function () {
+      var toggle = function () {
 
         // Get the target from the "data-target" attribute
         var target = $el.dataset.target;
-        console.log(target);
         var $target = document.getElementById(target);
 
         // Toggle the class on both the "navbar-burger" and the "navbar-menu"
         $el.classList.toggle('is-active');
         $target.classList.toggle('is-active');
+        $el.setAttribute('aria-expanded', $el.classList.contains('is-active') ? 'true' : 'false');
 
+      };
+      $el.addEventListener('click', toggle);
+      $el.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggle();
+        }
       });
     });
   }

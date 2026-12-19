@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Deliverables — CSE 481v Winter 2023</title>
+  <title>Deliverables — CSE 481v Winter 2027</title>
   <link href="https://fonts.googleapis.com/css?family=Noto+Sans|Noto+Serif|Yeon+Sung" rel="stylesheet">
 
   <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.13/css/regular.css"
@@ -55,7 +55,7 @@
         <span class="brand-name">AR/VR Capstone</span>
       </a>
 
-      <a role="button" class="navbar-burger" data-target="navbar-menu" aria-label="menu" aria-expanded="false">
+      <a role="button" tabindex="0" class="navbar-burger" data-target="navbar-menu" aria-label="menu" aria-controls="navbar-menu" aria-expanded="false">
         <span style="color:white" aria-hidden="true"></span>
         <span style="color:white" aria-hidden="true"></span>
         <span style="color:white" aria-hidden="true"></span>
@@ -75,15 +75,19 @@
                 <span>Demo Day</span>
             </a>
             -->
-            <a class="navbar-item "
+            <!--
+<a class="navbar-item "
                href="https://canvas.uw.edu/calendar?include_contexts=course_1860404">
                 <span>Calendar</span>
             </a>
+-->
 
-            <a class="navbar-item "
+            <!--
+<a class="navbar-item "
                href="https://canvas.uw.edu/courses/1860404/pages/lectures-and-tutorials">
                 <span>Slides</span>
             </a>
+-->
 
             <a class="navbar-item "
                 href="../deliverables/">
@@ -144,7 +148,7 @@
     <div class="container">
       <div class="content">
         <h2>Grading</h2>
-<p>Students will be evaluated in the following ways that aim at simulating industry work.</p>
+<p>Students will be evaluated in the following ways that aim at simulating industry work. Detailed rubrics for each item are listed under Deliverables and Tasks below.</p>
 <table class="table is-narrow is-bordered">
 <thead>
   <tr>
@@ -156,101 +160,297 @@
 </thead>
 <tbody>
   <tr>
-    <td>Individual Assignments</td>
-    <td>
-      <p>Introduction to Unity Demo</p>
-      <p>Unity XR Demo Application</p>
-    </td>
+    <td>XR Application</td>
+    <td>A small, open-ended XR app built in Unity to practice the core skills of XR development</td>
     <td>Individual</td>
     <td>5%</td>
   </tr>
   <tr>
-    <td>Team Deliverables</td>
-    <td>
-      <p>Project Requirements Document</p>
-      <p>Team Tutorial</p>
-    </td>
-    <td>Group</td>
-    <td>25%</td>
+    <td>AI-Assisted XR Application</td>
+    <td>Recreating part of a past capstone project with AI tools, with a chat history showing how they were used</td>
+    <td>Individual</td>
+    <td>5%</td>
   </tr>
   <tr>
-    <td>Feature Proof of Concepts</td>
+    <td>Project Requirements Document</td>
+    <td>The team's plan for the project, its user story and its three sprints</td>
+    <td>Group</td>
+    <td>10%</td>
+  </tr>
+  <tr>
+    <td>Team Tutorial</td>
+    <td>A 20 minute hands-on lesson for the class on one feature from your project</td>
+    <td>Group</td>
+    <td>10%</td>
+  </tr>
+  <tr>
+    <td>Sprint Proof of Concepts</td>
     <td>
-      <p>Discussing progress with the course staff the first week of each sprint</p>
-      <p>Task updates and images/videos/code snippets in a weekly report</p>
+      <p>A mid-sprint check-in with the course staff</p>
+      <p>A written progress report with task status, images, videos or code snippets, and LLM usage</p>
     </td>
     <td>Individual</td>
     <td>15% (5% for each sprint)</td>
   </tr>
   <tr>
-    <td>Feature Demos</td>
+    <td>Sprint Demos</td>
     <td>
-      <p>Providing demos of the completed feature to other teams</p>
-      <p>Collecting user feedback on the feature</p>
-      <p>Evaluated based on metrics in PRD</p>
+      <p>A live demo of the completed sprint</p>
+      <p>Collecting feedback from other teams</p>
+      <p>Evaluated based on the metrics in the PRD</p>
     </td>
     <td>Group</td>
     <td>30% (10% for each sprint)</td>
   </tr>
   <tr>
-    <td>Final Demo Video</td>
+    <td>Final Prototype Video</td>
     <td>
-      <p>1 minute demo video of the vertical slice</p>
+      <p>1 minute demo video of the final prototype</p>
     </td>
     <td>Group</td>
     <td>5%</td>
   </tr>
   <tr>
-    <td>Final Vertical Slice</td>
-    <td>Final application quality based on level of complexity, refinement, and holistic user experience</td>
+    <td>Final Prototype</td>
+    <td>A polished, coherent experience that combines all three sprints</td>
     <td>Group</td>
     <td>
       <p>20%</p>
     </td>
   </tr>
-</tr>
 </tbody>
-</table><h2>Deliverables and Tasks</h2>
+</table>
+<h2>Sprints and Late Work</h2>
+<p>Teams of four spend most of the quarter working in three two-week sprints, each adding one major piece of the final prototype. The first week of each sprint ends with a check-in with the course staff (the proof of concept), and the second week ends with a demo that other teams in the class try out and give feedback on.</p>
+<p>Late sprint work is accepted for a one week grace period with no penalty. After that, late work loses 50% of its credit.</p>
+
+<h2>Deliverables and Tasks</h2>
+<h3>XR Application</h3>
+<p>This individual assignment is a first, open-ended build with Unity on the Quest 3. The goal is to get hands-on with the basics of a 3D engine in an XR setting. Your app can be anything you like, as long as it includes all four of the following:</p>
+<table class="table is-narrow is-bordered">
+<thead>
+  <tr>
+    <th>Required element</th>
+    <th>Weight</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>The user can interact using controllers, hand tracking, or both</td>
+    <td>25%</td>
+  </tr>
+  <tr>
+    <td>A custom script or component that works with Unity's XR interaction system</td>
+    <td>25%</td>
+  </tr>
+  <tr>
+    <td>A way for the user to move around the scene (locomotion)</td>
+    <td>25%</td>
+  </tr>
+  <tr>
+    <td>Objects that behave using physics and/or collision detection</td>
+    <td>25%</td>
+  </tr>
+</tbody>
+</table>
+
+<h3>AI-Assisted XR Application</h3>
+<p>Next, you will rebuild part of a previous capstone project by yourself, this time working with AI coding tools. This gives you experience with more complex XR functionality, and a direct comparison between what you could build in the first assignment and what is possible with AI help.</p>
+<table class="table is-narrow is-bordered">
+<thead>
+  <tr>
+    <th>What we look for</th>
+    <th>Weight</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>At least two of the original project's core features are working</td>
+    <td>50%</td>
+  </tr>
+  <tr>
+    <td>Written fresh with modern tools instead of copying the original source code</td>
+    <td>25%</td>
+  </tr>
+  <tr>
+    <td>A chat history is included that shows how you used the AI tools</td>
+    <td>25%</td>
+  </tr>
+</tbody>
+</table>
+
 <h3>Product Requirements Document (PRD):</h3>
 <p>After firming up the project idea, each team will be required to create a <a href="https://en.wikipedia.org/wiki/Product_requirements_document">Product Requirements Document (PRD)</a> that details all the various aspects of the project. It is written to allow stakeholders to understand what a product should do, and also serves as a guiding document for the team that is building the product.</p>
-<p>The PRD should include a one paragraph summary of the project (summarize your project proposal), vertical slice (what are you going to deliver at the end of the quarter), the three core features along with their feasibility and metrics of completion, materials and outside help needed, budget, risks, and how risks will be addressed. Your PRD will be used to evaluate your progress throughout the rest of the course.</p>
-<p>PRD template: <a href="https://docs.google.com/document/d/1UDVjfZUorkVGf-bIQZLe6fD4SvolOGA2mj_jY-iiuD8/edit?usp=sharing">https://docs.google.com/document/d/1YNsYpxXnk1XpDINh36oyUXWpBQa983ueafEXNHuBrdo/edit?usp=sharing</a></p>
+<p>The PRD describes the ideal product you would build if you had unlimited time, then narrows down to what your team will actually build in one quarter. It should include:</p>
+<ol>
+  <li>A project description: the problem it solves, the target audience, and an analysis of competing or similar products</li>
+  <li>A user story of the final prototype, walking through what a person would experience from start to finish</li>
+  <li>A plan for the three sprints that lead to the final prototype, including how you will measure that each sprint is complete (qualitative or quantitative) and an assessment of its feasibility and risks</li>
+</ol>
+<p>Your PRD will be used to evaluate your progress throughout the rest of the course.</p>
+<table class="table is-narrow is-bordered">
+<thead>
+  <tr>
+    <th>What we look for</th>
+    <th>Weight</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Project description: the project solves a meaningful problem, has a clear audience, and is different from or better than existing solutions</td>
+    <td>10%</td>
+  </tr>
+  <tr>
+    <td>User story: gives a clear picture of the whole experience of using the final prototype</td>
+    <td>30%</td>
+  </tr>
+  <tr>
+    <td>Sprint 1 plan: fits within two weeks, has a clear measure of completion, and has realistic technical challenges with backup options</td>
+    <td>20%</td>
+  </tr>
+  <tr>
+    <td>Sprint 2 plan: same criteria as Sprint 1</td>
+    <td>20%</td>
+  </tr>
+  <tr>
+    <td>Sprint 3 plan: same criteria as Sprint 1</td>
+    <td>20%</td>
+  </tr>
+</tbody>
+</table>
+<h3>Sprint Proof of Concepts</h3>
+<p>At the end of the first week of each sprint, each team will meet with the course staff during class time to share progress and show an early version of the sprint's target feature.</p>
 
-<h3>Feature Proof of Concepts</h3>
-<p>At the end of the first week of the sprint each team will meet with the course staff during class time to provide updates on progress and show a proof of concept for the target feature.</p>
+<p>Each team will also add a report to the weekly updates document. For each team member, it lists the status of their tasks (completed, in-progress, blocked) with images, videos, or code snippets as evidence, and the tasks they plan to finish by the end of the sprint. Because LLM tools are part of the workflow, the report should also record how you used them during the sprint.</p>
 
-<p>During this first week of the sprint each team is required to try generating solutions for the feature from an LLM and sharing the results with the course staff, although it is not required to build off these results for the rest of the sprint.</p>
+<p>The proof of concept is graded per team member, based on the work you completed and documented.</p>
+<table class="table is-narrow is-bordered">
+<thead>
+  <tr>
+    <th>What we look for</th>
+    <th>Weight</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Enough work is finished to judge whether the sprint is feasible</td>
+    <td>40%</td>
+  </tr>
+  <tr>
+    <td>Images, videos, or code snippets show the completed work</td>
+    <td>40%</td>
+  </tr>
+  <tr>
+    <td>Remaining tasks for the sprint are described in enough detail</td>
+    <td>10%</td>
+  </tr>
+  <tr>
+    <td>LLM usage is documented</td>
+    <td>10%</td>
+  </tr>
+</tbody>
+</table>
 
-<p>Each team will also provide a report in the weekly updates document. The report must include the LLM results and the status of the tasks for each team member (completed, in-progress, blocked) with accompanying images, videos, or code snippets. The report must also include the tasks for each team member to complete the sprint.</p>
-
-<p>Evaluation of the proof of concept stage will be conducted per team member based on the work completed and demonstrated through accompanying documentation.</p>
-
-<h3>Feature Demos</h3>
-<p>During the final class session of each feature sprint each team will provide a demo of their feature to other students in the class and the course staff. The demo does not need to be incorporated into the vertical slice and can focus only on the functionality of the single feature.</p>
+<h3>Sprint Demos</h3>
+<p>During the final class session of each sprint, each team will demo that sprint's work live for the course staff and the other teams in the class. The demo does not need to be part of the final prototype and can focus only on what the sprint added.</p>
 
 <p>Each team will also need to prepare a user testing plan to collect feedback during this session, which can be in the form of interviews, questionnaires, structured observations, or other methods determined to provide actionable information.</p>
 
-<p>Evaluation of the demonstration will be based on the metrics of completion defined in the PRD and overall quality (i.e free of errors unique to the feature).</p>
+<p>Evaluation of the demo will be based on the completion metrics defined in the PRD and overall quality (i.e. free of errors unique to the sprint).</p>
+<table class="table is-narrow is-bordered">
+<thead>
+  <tr>
+    <th>What we look for</th>
+    <th>Weight</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>The live demo clearly shows that the sprint is complete</td>
+    <td>40%</td>
+  </tr>
+  <tr>
+    <td>The sprint meets the requirements written in the PRD</td>
+    <td>40%</td>
+  </tr>
+  <tr>
+    <td>The feedback collected from other teams is useful and specific</td>
+    <td>20%</td>
+  </tr>
+</tbody>
+</table>
 
 <h3>Team Tutorial</h3>
 <p>In the middle of the quarter each team will prepare a tutorial to be given to the rest of the class about one of the features from their project. Each team will have 20 minutes to present their tutorial and can also prepare a prerequisite document for what the class will need ready before the session.</p>
 
 <p>Everyone on the team is expected to be involved in the tutorial either through preparing the materials, templates, or presenting. The tutorial must include a hands-on component for the rest of the class to follow along.</p>
+<table class="table is-narrow is-bordered">
+<thead>
+  <tr>
+    <th>What we look for</th>
+    <th>Weight</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Hands-on engagement: the class actively builds something</td>
+    <td>40%</td>
+  </tr>
+  <tr>
+    <td>Depth of the material</td>
+    <td>20%</td>
+  </tr>
+  <tr>
+    <td>Flow of the presentation, so that people can learn from it</td>
+    <td>20%</td>
+  </tr>
+  <tr>
+    <td>Your individual contribution to preparing the tutorial</td>
+    <td>20%</td>
+  </tr>
+</tbody>
+</table>
 
-<h3>Vertical Slice Demo Video</h3>
+<h3>Final Prototype Video</h3>
 <p>Create a video that presents what the application should accomplish (or what challenge it is trying to solve), the capabilities of the application and an example of how it is played or used. The videos are going to be played during the demo session and uploaded to the UW Reality Lab YouTube account. <a href="https://www.youtube.com/watch?v=dUrnEzq_q60&list=PL8bmgwX9eBPGjM7NuYWPFbXIGKenRAg4Y">Examples of past videos</a>. The videos can be approximately 1 minute long. Can include narration (kickstarter style) or just demonstrate technical features of the project.</p>
 
-<h3>Demo Plan and Rehersal</h3>
+<h3>Demo Plan and Rehearsal</h3>
 <p>Each team will be required to come up with a demo plan, that includes the floor-plan layout for the space, any furniture/props and some signage for the team project. Each team will also need to prepare a demo 'script' and rehearse the script in the Lab, a week prior to the final demo day.</p>
 
 <h3>Demo Day</h3>
 <p>The final demo day will take place on campus during finals week, date and time TBD. There will be a rehearsal, one week prior. More details will be sent later in the quarter as they are confirmed.</p>
 <p>It will be very exciting, fun, and a fitting end to the capstone! It will be open to friends, family and general public. We will also invite a number of guests from companies like Microsoft, Magic Leap, Google, Meta, Valve, and more!</p>
 
-<h3>Final Vertical Slice</h3>
-<p>At the end of the course each team will present a vertical slice of their application incorporating their three features into a coherent experience. The vertical slice should demonstrate a vision of what the completed final product would be with a level of polish similar to the entire application.</p>
+<h3>Final Prototype</h3>
+<p>At the end of the course each team will present a final prototype of their application that brings the work from all three sprints together into one coherent experience. It should give a clear picture of what the finished product could become, and be polished enough that it feels like part of a real application.</p>
 
-<p>Staff will evaluate final vertical slices on complexity, refinement, wholistic user experience, and final demo presentation.</p>
+<p>Staff will evaluate the final prototype using this rubric:</p>
+<table class="table is-narrow is-bordered">
+<thead>
+  <tr>
+    <th>What we look for</th>
+    <th>Weight</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>It is a coherent experience that shows a meaningful portion of what the full product could be</td>
+    <td>30%</td>
+  </tr>
+  <tr>
+    <td>It is free of visual and usability errors</td>
+    <td>20%</td>
+  </tr>
+  <tr>
+    <td>It makes substantial use of the work from all three sprints</td>
+    <td>30%</td>
+  </tr>
+  <tr>
+    <td>It takes good advantage of XR: head tracking with full 6 degrees of freedom, controllers, hand tracking, and information about the user's space</td>
+    <td>20%</td>
+  </tr>
+</tbody>
+</table>
 
 <h3>After the Capstone Ends</h3>
 <p>Course related obligations end after demo day. However, some teams may choose to continue working on their capstone project in order to release it on the App Store, Open Source, etc. This is a great way to get your creations out into the world and gain recognition for your work! If your team would like to continue working on the project, please contact the course staff and we will be happy to help you!</p>
@@ -265,7 +465,7 @@
   <div class="container">
     <div class="content has-text-centered">
       <a href="https://realitylab.uw.edu/">
-        <img class="footer-logo" src="../static/logo.png"/>
+        <img class="footer-logo" src="../static/logo.png" alt="UW Reality Lab">
       </a>
     </div>
 </footer>

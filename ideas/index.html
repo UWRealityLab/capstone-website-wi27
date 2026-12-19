@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ideas — CSE 481v Winter 2023</title>
+  <title>Ideas — CSE 481v Winter 2027</title>
   <link href="https://fonts.googleapis.com/css?family=Noto+Sans|Noto+Serif|Yeon+Sung" rel="stylesheet">
 
   <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.13/css/regular.css"
@@ -55,7 +55,7 @@
           <span class="brand-name">AR/VR Capstone</span>
         </a>
   
-        <a role="button" class="navbar-burger" data-target="navbar-menu" aria-label="menu" aria-expanded="false">
+        <a role="button" tabindex="0" class="navbar-burger" data-target="navbar-menu" aria-label="menu" aria-controls="navbar-menu" aria-expanded="false">
           <span style="color:white" aria-hidden="true"></span>
           <span style="color:white" aria-hidden="true"></span>
           <span style="color:white" aria-hidden="true"></span>
@@ -75,15 +75,19 @@
                   <span>Demo Day</span>
               </a>
               -->
-              <a class="navbar-item "
+              <!--
+<a class="navbar-item "
                 href="https://canvas.uw.edu/calendar?include_contexts=course_1860404">
                   <span>Calendar</span>
               </a>
+-->
 
-              <a class="navbar-item "
+              <!--
+<a class="navbar-item "
                  href="https://canvas.uw.edu/courses/1860404/pages/lectures-and-tutorials">
                   <span>Slides</span>
               </a>
+-->
   
               <a class="navbar-item "
                   href="../deliverables/">
@@ -144,9 +148,27 @@
       <div class="content">
         <h2>Brainstorming Advice</h2>
 <p>While brainstorming, first define the problem you are trying to solve. Would people want to use it? Would it bring them joy and delight? Would it improve their lives? Would it be fun?</p>
-<p>Also think about each device category carefully, and what features it offers. e.g. Headsets are more immersive, but not as widely available. Phones are less immersive, but easy to use and almost everyone has one. It may also be possible to think of ideas that combine multiple devices. You could also imagine using extra hardware, sensors or instruments. Our primary devices for the class will be the <a href="https://www.meta.com/quest/quest-3/">Meta Quest 3</a> and the <a href="https://www.apple.com/apple-vision-pro/">Apple Vision Pro</a> but we can support project ideas with other devices as well.</p>
+<p>Also think carefully about the device you are building for. This quarter, every project will target the <a href="https://www.meta.com/quest/quest-3/">Meta Quest 3</a>, a standalone headset that runs without a PC or phone, so your ideas should play to its strengths and work within its limits. Here is what to keep in mind as a developer:</p>
+<h4>Features</h4>
+<ul>
+<li><strong>Mixed reality:</strong> cameras on the front of the headset let the user see the real room, and your app can place virtual objects in it. The headset can also detect surfaces like walls, floors and furniture, so virtual content can sit on a table or react to the room.</li>
+<li><strong>Input:</strong> users can hold two controllers, or use just their bare hands, which the headset tracks. Voice commands are also possible. You can design for one type of input or support several.</li>
+<li><strong>Standalone:</strong> the headset has its own processor, screen and battery, so it works without a computer, phone or cables. It displays sharp, smooth images that are suitable for reading text and detailed scenes.</li>
+<li><strong>Development tools:</strong> we will build with the Unity game engine, which has free tools for making apps for this headset. While developing, you can connect the headset to a Windows computer to test your app quickly instead of rebuilding it every time.</li>
+</ul>
+<h4>Limitations</h4>
+<ul>
+<li><strong>Limited power:</strong> the headset is closer to a phone than a gaming computer, so complex scenes with lots of objects, detailed lighting or heavy physics can run slowly. Test on the headset early and often.</li>
+<li><strong>Battery and heat:</strong> a charge lasts only about two hours of typical use, and demanding apps can make the headset warm and slow down.</li>
+<li><strong>Tracking limits:</strong> hand tracking can get confused by fast movements, hidden fingers or dim lighting. The headset also can't tell where the user is looking, so you can't use gaze as an input.</li>
+<li><strong>Real-world environment:</strong> mixed reality depends on the user's room, so your app should work in small, cluttered or dark spaces. Apps must ask the user for permission before using the cameras or room information.</li>
+<li><strong>Comfort:</strong> the headset is front-heavy, and low frame rates or awkward movement can make people feel sick, so design for comfort.</li>
+</ul>
 <p>Here are some more questions to think about: Who is the intended audience? How would you know you are successful? What are current solutions or why isn't this problem already solved? What does the VR/AR medium provide that is not possible/ or easy to do through other medium?</p>
 <p>Work in a team while brainstorming, document all ideas and iterate. Get lots of feedback from classmates/staff on the discussion board. And come up with a cool team name!</p>
+
+<h2>Winter 2026 Project Video Playlist</h2>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PL8bmgwX9eBPG0rkhO0pxacJBZzz5J-J_A" title="Winter 2026 project video playlist" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 <h2>Spring 2025 Project Video Playlist</h2>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?si=miEIlbMOBj_vV2Ca&amp;list=PL8bmgwX9eBPERPAoynWu9BqXM0iTUwDkx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -156,7 +178,7 @@
 <p>See the <a href="https://courses.cs.washington.edu/courses/cse481v/24sp/demo-day/">Spring 2024 Demo Day</a> for a full list of projects and accompanying 1-minute videos.</p>
 
 <h2>Winter 2023 Project Video Playlist</h2>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/playlist?list=PL8bmgwX9eBPGwnSEOHdVZf4oJ5fLOtaiv" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe title="Project video playlist" width="560" height="315" src="https://www.youtube.com/embed/playlist?list=PL8bmgwX9eBPGwnSEOHdVZf4oJ5fLOtaiv" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <h2>Winter 2023 Project Websites</h2>
 <p><h4><a href="https://uwrealitylab.github.io/xrcapstone23wi-team1/">Team 1: The Next-Generation Presentation Experience</a></h4></p>
@@ -193,7 +215,7 @@
 <p>Shane Lyu, Sharon Cai, Shelly Cai, Thompson Ngo</p>
 <h4><a href="https://uwrealitylab.github.io/xrcapstone22wi-team8/">Team 8: Boardless</a></h4>
 <p>Kyle Zhang, Yueqian Zhang, Apollo Zhu</p><h2>Spring 2021 Projects Video Playlist</h2>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PL8bmgwX9eBPGjM7NuYWPFbXIGKenRAg4Y" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><h2>Spring 2021 Projects Websites</h2>
+<iframe title="Project video playlist" width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PL8bmgwX9eBPGjM7NuYWPFbXIGKenRAg4Y" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><h2>Spring 2021 Projects Websites</h2>
 <p><h4><a href="https://uwrealitylab.github.io/xrcapstone21sp-team1/">Team 1: VR Dodgeball</a></h4></p>
 <p>Timothy Eng, Akash Sen, Clarisa Leu, Eddie Liu</p>
 <h4><a href="https://uwrealitylab.github.io/xrcapstone21sp-team2/">Team 2: Who’s the Murderer?</a></h4>
@@ -208,7 +230,7 @@
 <p>Peter Lin, Aayush Chhabra, Ramya Ravichandran Asha, Sarah Rashid</p>
 <h4><a href="https://uwrealitylab.github.io/xrcapstone21sp-team7/">Team 7: Zendin</a></h4>
 <p>Hristo Ramirez-Diaz, Phi Ton, Matthew Arnold, Jane Higa</p><h2>Spring 2020 Projects Video Playlist</h2>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PL8bmgwX9eBPE0Qf8Fk6nwMn7NFbpDGOBv" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><h2>Spring 2020 Projects Websites</h2>
+<iframe title="Project video playlist" width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PL8bmgwX9eBPE0Qf8Fk6nwMn7NFbpDGOBv" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><h2>Spring 2020 Projects Websites</h2>
 <p><h4><a href="https://uwrealitylab.github.io/vrcapstone20sp-team1/">Team 1: Ninja Game</a></h4></p>
 <p>Natalia Abrosimova, Marc Arceo, Corey Seaman, Lily Zhao</p>
 <h4><a href="https://uwrealitylab.github.io/vrcapstone20sp-team2">Team 2: Vacc Inc.</a></h4>
@@ -223,7 +245,7 @@
 <p>Julian Gallegos, Patrick Mao, James Morren, Abhinav Singh</p>
 <h4><a href="https://uwrealitylab.github.io/vrcapstone20sp-team7/">Team 7: Mind Your Touch</a></h4>
 <p>Kai-Wei Chang, Cheng Ni, Pei Lin Wu, Sujie Zhou</p><h2>Spring 2019 Projects Video Playlist</h2>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PL8bmgwX9eBPGBG3Fh-wFPQAHgf2J6bgsB" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><h2>Spring 2019 Projects Websites</h2>
+<iframe title="Project video playlist" width="560" height="315" src="https://www.youtube.com/embed/videoseries?list=PL8bmgwX9eBPGBG3Fh-wFPQAHgf2J6bgsB" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><h2>Spring 2019 Projects Websites</h2>
 <p><h4><a href="https://uwrealitylab.github.io/vrcapstone19sp-team1/">Team 1: EasyMath</a></h4></p>
 <p>Matthew Chun, Esteban Posada, Jin An (Simon) San, Tanuj Jhawar</p><p><h4><a href="https://uwrealitylab.github.io/vrcapstone19sp-team2/">Team 2: VR Escape Room</a></h4></p>
 <p>Yifan Xu, Qian Yan, Jiwen Wu, Yexiang Shao</p><p><h4><a href="https://uwrealitylab.github.io/vrcapstone19sp-team3/">Team 3: ChatAssist</a></h4></p>
@@ -232,7 +254,7 @@
 <p>Luke Manship, Ilya Kucherov, Kyle Yan, David Chen</p><p><h4><a href="https://uwrealitylab.github.io/vrcapstone19sp-team6/">Team 6: Finding Seattle</a></h4></p>
 <p>Aaron Johnston, Alison Ng, Amy Shah, Erika Wolfe</p><p><h4><a href="https://uwrealitylab.github.io/vrcapstone19sp-team7/">Team 7: Psychedelic Symphony</a></h4></p>
 <p>Ben Celsi, PJ Kumlue, AJ Kruse, Hannah Werbel</p><h2>Fall 2018 Projects Video Playlist</h2>
-<iframe width="100%" height="400"
+<iframe title="Project video playlist" width="100%" height="400"
                     src="https://www.youtube.com/embed/videoseries?list=PL8bmgwX9eBPGw-icWJ12g6vIXdo761sbX"
                     frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><h2>Fall 2018 Projects Websites</h2>
 <p><h4><a href="https://dexperiencevr.home.blog/">Team 1: Dexperience VR</a></h4></p>
@@ -242,7 +264,7 @@
 <p>Anny Kong, Charles Mihran, Xiuxing Lao, Yuyang Ge</p><p><h4><a href="https://rockit-physics.github.io/">Team 5: RockIT Physics</a></h4></p>
 <p>Candice Miao, Jeff Xu, Phoenix Meadowlark, Ryan Matthew Smith</p><p><h4><a href="https://boundlessworkspace.weebly.com/">Team 6: Boundless Workspace</a></h4></p>
 <p>Peyton Mash, Paul Yoo, Tianqi Wang, Alan Yingru Feng</p><h2>Spring 2016 Projects Video Playlist</h2>
-<iframe width="100%" height="400" src="https://www.youtube.com/embed/videoseries?list=PLSCK7y_AEdoZLOjca-f0yNCtGl1MakBWt" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><h2>Spring 2016 Project Progress Reports</h2>
+<iframe title="Project video playlist" width="100%" height="400" src="https://www.youtube.com/embed/videoseries?list=PLSCK7y_AEdoZLOjca-f0yNCtGl1MakBWt" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><h2>Spring 2016 Project Progress Reports</h2>
 <p><h3><a href="https://drive.google.com/open?id=1keN4QlMMa7Gx5JeQb2g_SJE4SgXe9ya3wcVK8d6RlqQ">Team 1: Augmented Tower Defense</a></h3></p>
 <p>Cole Dearmon-Moore, Viktor Farkas, Jeffrey Linden, Brandon Luu</p><p><h3><a href="https://drive.google.com/open?id=1WJgGndsclT3A8IYw8Q4Mic4Wh4D-lsOvZWoawNa_Fx4">Team 2: DawgFights</a></h3></p>
 <p>John Buscher, Michelle Cho, Jason Vigil, Kritin Vij</p><p><h3><a href="https://drive.google.com/open?id=1eq8wfVXMyWhcSwYK5Qhee1TU6RpOAEcV1CpI0JLTltk">Team 3: HoloPaint</a></h3></p>
@@ -263,7 +285,7 @@
   <div class="container">
     <div class="content has-text-centered">
       <a href="https://realitylab.uw.edu/">
-        <img class="footer-logo" src="../static/logo.png"/>
+        <img class="footer-logo" src="../static/logo.png" alt="UW Reality Lab">
       </a>
     </div>
 </footer>
